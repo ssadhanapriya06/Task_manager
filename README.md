@@ -39,3 +39,4 @@ Create a Google Sheet named **Telegram Task Assistant** with a tab named **`task
 
    <img width="610" height="529" alt="image" src="https://github.com/user-attachments/assets/15cd9818-8bf0-48d0-b31c-b31687ce4226" />
 
+<img width="609" height="559" alt="image" src="https://github.com/user-attachments/assets/2ab99594-b31c-4113-b1b8-73c4214e92e6" />
